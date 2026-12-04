@@ -12,6 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/github/license/GeiserX/smart-covers?style=flat-square&color=AA5CC3" alt="License"/></a>
   <a href="https://github.com/GeiserX/smart-covers/releases"><img src="https://img.shields.io/github/downloads/GeiserX/smart-covers/total?style=flat-square&color=6B4C9A" alt="Downloads"/></a>
   <a href="https://github.com/awesome-jellyfin/awesome-jellyfin#readme"><img src="https://img.shields.io/badge/listed%20on-awesome--jellyfin-00a4dc?style=flat-square&logo=jellyfin&logoColor=white" alt="Listed on awesome-jellyfin"/></a>
+  <a href="https://owndata.club/projects/jellyfin/"><img src="https://owndata.club/assets/badge/member.svg" alt="Member of OwnDataClub"/></a>
 </p>
 
 ---
