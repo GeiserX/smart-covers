@@ -30,6 +30,7 @@ on:
     paths:
       - 'docs/**'
       - 'zensical.toml'
+      - 'overrides/**'
       - '.github/workflows/docs.yml'
       - '.github/scripts/site-check.py'
       # The catalog rides in this artifact: a manifest change must redeploy.
