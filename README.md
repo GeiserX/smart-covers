@@ -60,6 +60,21 @@ It worked when the SmartCovers page shows three green lines (PDF rendering, ffmp
 - [whisper-subs](https://github.com/GeiserX/whisper-subs): subtitles generated on your own server with local Whisper models
 - [jellyfin-telegram-channel-sync](https://github.com/GeiserX/jellyfin-telegram-channel-sync): Jellyfin user access that follows Telegram channel membership
 
+## Support this project
+
+**Disclosure.** The links below are affiliate links. The maintainer may earn a commission at no extra cost to you.
+
+- Get [20% off your first eligible Hostinger VPS plan](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) with code `ZETQINFOOMAB`.
+- Get [$20 in Railway starter credit](https://railway.com?referralCode=QfZlHJ) when you sign up through the link and upgrade to a paid plan.
+- [Stream with Jellyfin or Plex on a managed RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342) with a compatible plan.
+
+[CashPilot](https://github.com/GeiserX/CashPilot) can earn passive income by running apps on a machine you already have.
+Earnings depend on your country, ISP and hardware. CashPilot's referral links also support GeiserX projects.
+
+Find more offers in the [GeiserX referral directory](https://geiserx.github.io/referrals/).
+
+Star the project on GitHub or give directly through [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+
 ## License
 
 [GPL-3.0-or-later](LICENSE). Bundled third-party components are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

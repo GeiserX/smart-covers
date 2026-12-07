@@ -111,6 +111,10 @@ https://geiserx.github.io/smart-covers/manifest.json
 - A security problem: follow the [security policy](https://github.com/GeiserX/smart-covers/blob/main/SECURITY.md), never a public issue.
 - Building from source, tests, what ships in the zip and how a release reaches the catalog: [Development](development.md).
 
+## Support this project
+
+See [Support this project](support.md) for hosting offers and ways to fund development.
+
 ## License
 
 smart-covers is released under the [GPL-3.0-or-later](https://github.com/GeiserX/smart-covers/blob/main/LICENSE) license. Bundled third-party components are listed in [THIRD-PARTY-NOTICES.md](https://github.com/GeiserX/smart-covers/blob/main/THIRD-PARTY-NOTICES.md).
