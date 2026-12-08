@@ -6,6 +6,7 @@ Tools and discounts that pair well with Smart Covers — a place to run the Jell
 
 | Tool | How it helps | Discount / code |
 |---|---|---|
+| [Unraid](https://unraid.net/pricing?via=b4de8c) | NAS and Docker/VM OS to run Jellyfin and your book, comic and audiobook library on your own homelab server | — |
 | [RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342) | A managed seedbox with Jellyfin/Plex streaming on its non-Lean plans, so you can add Smart Covers without running the server yourself | — |
 | [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | A Linux VPS to run Jellyfin with Docker, then install Smart Covers as in [Getting started](getting-started.md) | **Up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`) |
 
