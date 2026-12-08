@@ -111,9 +111,9 @@ https://geiserx.github.io/smart-covers/manifest.json
 - A security problem: follow the [security policy](https://github.com/GeiserX/smart-covers/blob/main/SECURITY.md), never a public issue.
 - Building from source, tests, what ships in the zip and how a release reaches the catalog: [Development](development.md).
 
-## Support this project
+## Useful tools & discounts
 
-See [Support this project](support.md) for hosting offers and ways to fund development.
+Want a server or a managed seedbox to run Jellyfin on? See [Tools & Discounts](tools.md).
 
 ## License
 
