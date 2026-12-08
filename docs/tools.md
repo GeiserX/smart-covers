@@ -6,7 +6,7 @@ Tools and discounts that pair well with Smart Covers — a place to run the Jell
 
 | Tool | How it helps | Discount / code |
 |---|---|---|
-| [RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342) | A managed seedbox with Jellyfin/Plex streaming, so you can add Smart Covers without running the server yourself | — |
+| [RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342) | A managed seedbox with Jellyfin/Plex streaming on its non-Lean plans, so you can add Smart Covers without running the server yourself | — |
 | [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | A Linux VPS to run Jellyfin with Docker, then install Smart Covers as in [Getting started](getting-started.md) | **Up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`) |
 
 ## Companion projects

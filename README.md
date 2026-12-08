@@ -64,7 +64,7 @@ It worked when the SmartCovers page shows three green lines (PDF rendering, ffmp
 
 If you want Jellyfin running on a server rather than at home, these can host the library Smart Covers fills in:
 
-- **[RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342)** — a managed seedbox with Jellyfin/Plex streaming, so you can add Smart Covers without running the server yourself.
+- **[RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342)** — a managed seedbox with Jellyfin/Plex streaming on its non-Lean plans, so you can add Smart Covers without running the server yourself.
 - **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run Jellyfin with Docker; up to 20% off your first 12+ month plan (code `ZETQINFOOMAB`).
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
 - More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**, and on the docs site: [Tools & Discounts](https://geiserx.github.io/smart-covers/tools/).
