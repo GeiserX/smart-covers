@@ -1,3 +1,8 @@
+---
+title: "Configure online lookup, API keys, drawn covers, and DPI"
+description: "Configure online cover fetching, optional Google Books API key, drawn fallback covers, PDF DPI, extraction timeout, JPEG quality, and library toggles."
+---
+
 # Configuration
 
 After installation, configure the plugin in **Dashboard > SmartCovers** (appears in the sidebar):

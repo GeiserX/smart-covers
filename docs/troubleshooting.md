@@ -1,3 +1,8 @@
+---
+title: "Fix missing PDF, comic, audio, and Google Books covers"
+description: "Diagnose unenabled libraries, missing PDFium or ffmpeg support, skipped comics, higher-priority fetchers, Google Books quota limits, and task logs."
+---
+
 # Troubleshooting
 
 **Installed and restarted, but nothing changed**

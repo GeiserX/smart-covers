@@ -1,3 +1,8 @@
+---
+title: "Install from the Jellyfin catalog and enable per library"
+description: "Add the SmartCovers repository URL or install the release zip on Jellyfin 10.11+, enable it per library, refresh images, and check requirements."
+---
+
 # Getting started
 
 ## From Plugin Repository (Recommended)

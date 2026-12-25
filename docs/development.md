@@ -1,3 +1,8 @@
+---
+title: "Build the .NET 9 plugin, merge SharpCompress, and release"
+description: "Build and test SmartCovers on .NET 9.0, check formatting, merge SharpCompress with ILRepack, update manifest.json for releases, and build the docs."
+---
+
 # Development
 
 ## Build

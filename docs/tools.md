@@ -1,3 +1,8 @@
+---
+title: "Jellyfin hosting, seedboxes, and discounts for media servers"
+description: "Optional Unraid, managed seedbox, and VPS hosting options for running Jellyfin with SmartCovers, plus companion projects and ways to support the repo."
+---
+
 # Useful tools & discounts
 
 Tools and discounts that pair well with Smart Covers — a place to run the Jellyfin server whose books, comics and audiobooks it gives covers to. You do not need any of them to use Smart Covers.
