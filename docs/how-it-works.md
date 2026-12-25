@@ -1,3 +1,8 @@
+---
+title: "How PDF, EPUB, MOBI, comic, audio, and online lookups work"
+description: "See how SmartCovers extracts PDF, EPUB, MOBI, CBZ/CBR, and audio art, handles folder audiobooks, queries online catalogues, and retries missed items."
+---
+
 # How it works
 
 ## Supported formats

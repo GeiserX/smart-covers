@@ -1,4 +1,6 @@
 ---
+title: "Jellyfin cover plugin for PDF, EPUB, CBZ, CBR, and audio"
+description: "Jellyfin 10.11+ plugin that extracts covers from PDF, EPUB, MOBI, CBZ/CBR, and audio files, with Open Library, Google Books, and optional drawn covers."
 hide:
   - navigation
 ---
