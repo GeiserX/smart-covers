@@ -94,13 +94,13 @@ https://geiserx.github.io/smart-covers/manifest.json
 - SmartCovers is an image provider inside Jellyfin. Jellyfin asks it for a cover when it scans a book, audiobook or track that has none, and stores what comes back like any other fetched image. Your files are never changed.
 - It is off on every library until you click **Enable** on the SmartCovers page, including libraries you create later. See [Turn it on per library](getting-started.md#turn-it-on-per-library).
 - Jellyfin asks once per item. Items that were already in the library, or that missed while a catalogue was down, are retried by the **Refresh items missing a cover** task every night at 04:00, or by hand from Dashboard > Scheduled Tasks. See [Refreshing covers that were missed](how-it-works.md#refreshing-covers-that-were-missed).
-- Four settings: online fetching on or off, PDF DPI, JPEG quality and a per-file timeout. See [Configuration](configuration.md).
+- Configurable settings: online fetching on or off, an optional Google Books API key, drawn fallback covers, PDF DPI, JPEG quality and a per-file timeout. See [Configuration](configuration.md).
 
 ## What it does not do
 
 - It never replaces a cover that exists. If Jellyfin, Bookshelf or another provider already supplied one, SmartCovers is not asked; delete that cover and refresh to force it.
 - It does not run on a library where it is not enabled, and it does not cover items scanned before it was enabled until a refresh or the nightly task reaches them.
-- A file with no cover inside, with online fetching off, stays blank.
+- A file with no cover inside, with online fetching and drawn covers both off, stays blank.
 
 ## Privacy
 
